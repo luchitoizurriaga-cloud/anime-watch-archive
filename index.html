@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Watch Archive | The Ultimate Collection</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <img src="anime_watches_archive_logo.png" alt="Logo" class="header-logo">
+            <h1>Anime Watch <span>Archive</span></h1>
+            <p class="subtitle">Base de datos de colaboraciones oficiales entre relojería y anime.</p>
+            
+            <div class="search-container">
+                <input type="text" id="buscador" placeholder="Busca por anime, marca o modelo (ej. Seiko, Naruto...)" autocomplete="off">
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="categories-section">
+            <div class="categories-title">
+                <h2>Categorías</h2>
+            </div>
+            <div class="categories-grid">
+                <div class="category-box" id="category-animes">
+                    <h3>Anime & Games</h3>
+                    <div id="animes-list" class="category-list"></div>
+                </div>
+                <div class="category-box" id="category-brands">
+                    <h3>Brands</h3>
+                    <div id="brands-list" class="category-list"></div>
+                </div>
+            </div>
+        </section>
+
+        <div class="filters-toggle">
+            <button id="toggle-filters" class="toggle-btn">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                    <line x1="3" y1="6" x2="17" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="20" cy="6" r="2" fill="currentColor"/>
+                    <line x1="7" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="4" cy="12" r="2" fill="currentColor"/>
+                    <line x1="3" y1="18" x2="15" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="18" cy="18" r="2" fill="currentColor"/>
+                </svg>
+            </button>
+        </div>
+
+        <section id="filters" class="filters-section">
+            <div class="filter-group">
+                <h3>Marcas</h3>
+                <div id="filter-marcas" class="filter-buttons"></div>
+            </div>
+            <div class="filter-group">
+                <h3>Animes</h3>
+                <div id="filter-animes" class="filter-buttons"></div>
+            </div>
+            <div class="filter-group">
+                <h3>Año</h3>
+                <div class="year-range">
+                    <label>Desde: <input type="number" id="year-min" placeholder="2010"></label>
+                    <label>Hasta: <input type="number" id="year-max" placeholder="2030"></label>
+                </div>
+            </div>
+            <button id="reset-filters" class="reset-button">Limpiar filtros</button>
+        </section>
+
+        <section id="lista-relojes" class="gallery">
+            <p class="loading">Cargando archivo...</p>
+        </section>
+    </main>
+
+    <!-- Modal para detalles de reloj -->
+    <div id="watch-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modal-watch-image" src="" alt="">
+                </div>
+                <div class="modal-details">
+                    <h2 id="modal-watch-title"></h2>
+                    <div class="modal-info">
+                        <p><strong>Colección:</strong> <span id="modal-collection"></span></p>
+                        <p><strong>Anime:</strong> <span id="modal-anime"></span></p>
+                        <p><strong>Marca:</strong> <span id="modal-brand"></span></p>
+                        <p><strong>Modelo:</strong> <span id="modal-model"></span></p>
+                        <p><strong>Edición:</strong> <span id="modal-edition"></span></p>
+                        <p><strong>Año:</strong> <span id="modal-year"></span></p>
+                        <p><strong>Detalles:</strong> <span id="modal-details"></span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Anime Watch Archive - Watches and anime</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

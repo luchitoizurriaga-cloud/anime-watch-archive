@@ -1,0 +1,62 @@
+[
+  {
+    "modelo": "SARX119",
+    "anime": "Nausicaä",
+    "marca": "Seiko",
+    "collection": "Studio Ghibli Collection",
+    "edicion": "Edición Limitada (1,500 pzs) - JDM",
+    "año": 2024,
+    "detalles": "Automático (6R51). Acero inoxidable. Cristal de Zafiro de doble curvatura. 100m (10 bar) WR.",
+    "imagen": "https://via.placeholder.com/300x300?text=Seiko+Nausicaa"
+  },
+  {
+    "modelo": "GA-110JDB-1A",
+    "anime": "Dragon Ball Z",
+    "marca": "Casio",
+    "collection": "Battle Shonen Collection",
+    "edicion": "Edición Limitada - Global",
+    "año": 2020,
+    "detalles": "Cuarzo. Resina reforzada. Cristal Mineral. 200m (20 bar) WR. (Resistente a campos magnéticos).",
+    "imagen": "https://via.placeholder.com/300x300?text=G-Shock+DBZ"
+  },
+  {
+    "modelo": "SBSA091",
+    "anime": "Naruto (Sasuke)",
+    "marca": "Seiko",
+    "collection": "Ninja Legends Collection",
+    "edicion": "Edición Limitada (6,500 pzs) - Global",
+    "año": 2020,
+    "detalles": "Automático (4R36). Acero inoxidable. Cristal Hardlex. 100m (10 bar) WR.",
+    "imagen": "https://via.placeholder.com/300x300?text=Seiko+Sasuke"
+  },
+  {
+    "modelo": "DW-6900 AKIRA",
+    "anime": "Akira",
+    "marca": "Casio",
+    "collection": "Cyberpunk Classics",
+    "edicion": "Edición Limitada (1,000 pzs) - JDM",
+    "año": 2013,
+    "detalles": "Digital (Cuarzo). Resina. Cristal Mineral. 200m (20 bar) WR.",
+    "imagen": "https://via.placeholder.com/300x300?text=Casio+Akira"
+  },
+  {
+    "modelo": "SBSA037",
+    "anime": "JoJo's Bizarre Adventure",
+    "marca": "Seiko",
+    "collection": "Bizarre Adventure Collection",
+    "edicion": "Edición Limitada (1,000 pzs) - JDM",
+    "año": 2019,
+    "detalles": "Automático (4R36). Acero inoxidable. Cristal Hardlex. 100m (10 bar) WR.",
+    "imagen": "https://via.placeholder.com/300x300?text=Seiko+JoJo"
+  },
+  {
+    "modelo": "SRPH65K1",
+    "anime": "One Piece (Luffy)",
+    "marca": "Seiko",
+    "collection": "Adventure Collection",
+    "edicion": "Edición Limitada (5,000 pzs) - Global",
+    "año": 2021,
+    "detalles": "Automático (4R36). Acero inoxidable. Cristal Hardlex. 100m (10 bar) WR.",
+    "imagen": "https://via.placeholder.com/300x300?text=Seiko+Luffy"
+  }
+]
